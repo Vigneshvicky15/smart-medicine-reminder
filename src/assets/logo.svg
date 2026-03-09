@@ -1,0 +1,18 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Smart Medicine Reminder Logo</title>
+  <desc id="desc">A pill combined with a clock to represent medicine reminders.</desc>
+  <defs>
+    <linearGradient id="pillGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+  </defs>
+  <rect x="8" y="20" width="32" height="24" rx="12" fill="url(#pillGradient)" />
+  <rect x="24" y="20" width="32" height="24" rx="12" fill="#ffffff" opacity="0.95" />
+  <circle cx="44" cy="20" r="10" fill="#0f172a" opacity="0.08" />
+  <circle cx="44" cy="20" r="8" fill="#ffffff" />
+  <circle cx="44" cy="20" r="6" fill="#2563eb" />
+  <rect x="43" y="15" width="2" height="6" rx="1" fill="#ffffff" />
+  <rect x="44" y="19" width="4" height="2" rx="1" fill="#ffffff" transform="rotate(40 44 20)" />
+</svg>
+
